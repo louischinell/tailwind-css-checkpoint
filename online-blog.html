@@ -6,9 +6,224 @@
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="bg-rose-100">
+       
+ <nav class="relative bg-rose-300 text-rose-800">
+    <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+        <h2 class="text-4xl pt-2"><a href="/online-blog.html">BLOQ.</a></h2>
+      <div class="relative flex h-16 items-center justify-end">
+        <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+          <!-- Mobile menu button-->
+          <button type="button" command="--toggle" commandfor="mobile-menu" class="relative inline-flex items-center justify-center rounded-md p-2 text-white hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
+            <span class="absolute -inset-0.5"></span>
+            <span class="sr-only">Open main menu</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 in-aria-expanded:hidden">
+              <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
+              <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+        <div class="hidden sm:ml-6 sm:block sm:items-stretch sm:justify-start flex">
+             <a href="#feature" class="rounded-md text-xl px-3 py-2 mr-10 text-sm font-medium hover:bg-white/5 hover:text-white">Featured</a>
+              <a href="#articles" class="rounded-md text-xl px-3 py-2 mr-10 text-sm font-medium hover:bg-white/5 hover:text-white">Latest</a>
+              <a href="#contact" class="rounded-md text-xl px-3 py-2 text-sm font-medium hover:bg-white/5 hover:text-white">Newsletter</a>
+
+        </div>
     
-    <button><a href="/">Back</a></button>
+      </div>
+    </div>
+  
+    <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+      <div class="space-y-1 px-2 pt-2 pb-3">
+        <a href="#feature" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">About</a>
+        <a href="#articles" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Projects</a>
+        <a href="#contact" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+    </div>
+    </el-disclosure>
+</nav>
+
+
+<p class="text-center text-2xl px-8 py-5 m-5 text-rose-300">BLOQ. your platform for nihil assumenda alias harum et iusto tenetur. <br> Dolor sit amet consectetur adipisicing elit.</p>
+
+  <section class="bg-white pb-5" id="feature">
+<h1 class="text-rose-800 pt-5">Our top entries ☆</h1>
+<div class="grid grid-cols-1 lg:grid-cols-3 md:grid-cols-2 gap-5 gap-x-3 justify-items-center p-2 lg:px-25">         
+
+    <div class="bg-rose-50 rounded-2xl overflow-hidden block max-w-sm border border-rose-400  shadow-xs">
+        <a href="#">
+            <img class="rounded-t-base max-h-[15rem] w-full" src="https://images.unsplash.com/photo-1619922800069-098b291b8f17?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGluayUyMGFlc3RoZXRpY3xlbnwwfHwwfHx8MA%3D%3D" alt="" />
+        </a>
+        <div class="p-6 text-center">
+            <a href="#">
+                <h5 class=" mb-6 text-xl text-left font-semibold tracking-tight text-rose-800">The stars</h5>
+            </a>
+            <p class="italic text-left text-md">''Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit officiis corporis nobis saepe repellat. <br> Quam exercitationem accusantium velit quidem, voluptate iusto quo id asperiores? 
+                Placeat mollitia veritatis vitae, inventore amet, tenetur doloremque quae commodi. <br>Fuga dicta eum molenima ...''</p>
+            <a href="#" class="text-rose-300 border-rose-200 bg-white border rounded-2xl hover:bg-rose-200 hover:text-white text-sm px-4 py-2.5 focus:outline-none font-medium">
+                Read more
+            </a>
+        </div>
+    </div>
+
+    <div class="bg-rose-50 rounded-2xl overflow-hidden block max-w-sm border border-rose-400  shadow-xs">
+        <a href="#">
+            <img class="rounded-t-base max-h-[15rem] w-full" src="https://i.pinimg.com/736x/b6/a2/5f/b6a25f3f989d22516e696978093ff3e1.jpg" alt="" />
+        </a>
+        <div class="p-6 text-center">
+            <a href="#">
+                <h5 class=" mb-6 text-xl text-left font-semibold tracking-tight text-rose-800">10 delicious and easy breakfasts</h5>
+            </a>
+            <p class="italic text-left text-md">''Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit officiis corporis nobis saepe repellat. <br> Quam exercitationem accusantium velit quidem, voluptate iusto quo id asperiores? 
+                Placeat mollitia veritatis vitae, inventore amet, tenetur doloremque quae commodi. <br>Fuga dicta eum molenima ...''</p>
+            <a href="#" class="text-rose-300 border-rose-200 bg-white border rounded-2xl hover:bg-rose-200 hover:text-white text-sm px-4 py-2.5 focus:outline-none font-medium">
+                Read more
+            </a>
+        </div>
+    </div>
+
+    <div class="bg-rose-50 rounded-2xl overflow-hidden block max-w-sm border border-rose-400  shadow-xs">
+        <a href="#">
+            <img class="rounded-t-base max-h-[15rem] w-full" src="https://img.freepik.com/free-photo/still-life-with-flower-arrangement_23-2149307912.jpg?semt=ais_hybrid&w=740&q=80" alt="" />
+        </a>
+        <div class="p-6 text-center">
+            <a href="#">
+                <h5 class=" mb-6 text-xl text-left font-semibold tracking-tight text-rose-800">Your soul flower</h5>
+            </a>
+            <p class="italic text-left text-md">''Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit officiis corporis nobis saepe repellat. <br> Quam exercitationem accusantium velit quidem, voluptate iusto quo id asperiores? 
+                Placeat mollitia veritatis vitae, inventore amet, tenetur doloremque quae commodi. <br>Fuga dicta eum molenima ...''</p>
+            <a href="#" class="text-rose-300 border-rose-200 bg-white border rounded-2xl hover:bg-rose-200 hover:text-white text-sm px-4 py-2.5 focus:outline-none font-medium">
+                Read more
+            </a>
+        </div>
+    </div>
+
+
+
+</div>
+<p class="text-right text-rose-800 p-3"><u>More of our favs</u> ></p>
+  </section>
+
+  <section class="my-6">
+    <h2 class="text-2xl text-center mb-3 text-rose-400">Browse our categories:</h2>
+    <div class="container mx-auto flex justify-around flex-wrap md:flex-nowrap gap-y-3 md:px-15">
+    <span class="inline-flex items-center rounded-2xl hover:cursor-pointer bg-yellow-50 p-3 text-md font-medium text-yellow-800 inset-ring inset-ring-yellow-600/20">Mental wellness</span>
+    <span class="inline-flex items-center rounded-2xl hover:cursor-pointer bg-green-50 p-3 text-md font-medium text-green-700 inset-ring inset-ring-green-600/20">Health and Food</span>
+    <span class="inline-flex items-center rounded-2xl hover:cursor-pointer bg-indigo-50 p-3 text-md font-medium text-indigo-700 inset-ring inset-ring-indigo-700/10">Celestials</span>
+    <span class="inline-flex items-center rounded-2xl hover:cursor-pointer bg-pink-50 p-3 text-md font-medium text-pink-700 inset-ring inset-ring-pink-700/10">Flowers and nature</span>
+ </div>
+  </section>
+  <article>
+    <h1 id="articles" class="py-2 text-rose-800">Latest blog entries</h1>
+
+    
+<div href="#" class="grid grid-cols-1 md:grid-cols-2 bg-rose-50 p-6 border border-rose-300 rounded-4xl w-fit lg:w-5xl mx-auto my-3">
+    <img class="w-fit h-[17rem]" src="https://wallpapers.com/images/featured/aesthetic-pink-pictures-hp1cau7dhg78eds7.jpg" alt="">
+    <div class="flex flex-col p-6 leading-normal">
+        <h5 class="mb-2 text-2xl text-rose-800 font-bold tracking-tight">Title ipsum lor sit amet.</h5>
+        <p class="italic text-sm text-rose-300 mb-3">Posted on: 12/02/2026</p>
+        <p class="mb-6 text-body">''Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla, veritatis culpa? Voluptatum, quae recusandae. <br>
+            Sit amet consectetur adipisicing elit. Quo nulla eos saepe culpa optio quidem! Voluptatum, sit ipsum. Aperiam...''</p>
+            <a href="#" class="text-rose-300 border-rose-200 bg-white border rounded-2xl hover:bg-rose-200 hover:text-white text-sm px-4 py-2.5 focus:outline-none font-medium w-fit mt-4">
+                Read more
+            </a>
+    </div>
+</div>
+
+<div href="#" class="grid grid-cols-1 md:grid-cols-2 bg-rose-50 p-6 border border-rose-300 rounded-4xl w-fit lg:w-5xl mx-auto my-3">
+    <img class="w-fit h-[17rem]" src="https://wallpapers.com/images/featured/aesthetic-pink-pictures-hp1cau7dhg78eds7.jpg" alt="">
+    <div class="flex flex-col p-6 leading-normal">
+        <h5 class="mb-2 text-2xl text-rose-800 font-bold tracking-tight">Title ipsum lor sit amet.</h5>
+        <p class="italic text-sm text-rose-300 mb-3">Posted on: 12/02/2026</p>
+        <p class="mb-6 text-body">''Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla, veritatis culpa? Voluptatum, quae recusandae. <br>
+            Sit amet consectetur adipisicing elit. Quo nulla eos saepe culpa optio quidem! Voluptatum, sit ipsum. Aperiam...''</p>
+            <a href="#" class="text-rose-300 border-rose-200 bg-white border rounded-2xl hover:bg-rose-200 hover:text-white text-sm px-4 py-2.5 focus:outline-none font-medium w-fit mt-4">
+                Read more
+            </a>
+    </div>
+</div>
+
+<div href="#" class="grid grid-cols-1 md:grid-cols-2 bg-rose-50 p-6 border border-rose-300 rounded-4xl w-fit lg:w-5xl mx-auto my-3">
+    <img class="w-fit h-[17rem]" src="https://wallpapers.com/images/featured/aesthetic-pink-pictures-hp1cau7dhg78eds7.jpg" alt="">
+    <div class="flex flex-col p-6 leading-normal">
+        <h5 class="mb-2 text-2xl text-rose-800 font-bold tracking-tight">Title ipsum lor sit amet.</h5>
+        <p class="italic text-sm text-rose-300 mb-3">Posted on: 12/02/2026</p>
+        <p class="mb-6 text-body">''Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla, veritatis culpa? Voluptatum, quae recusandae. <br>
+            Sit amet consectetur adipisicing elit. Quo nulla eos saepe culpa optio quidem! Voluptatum, sit ipsum. Aperiam...''</p>
+            <a href="#" class="text-rose-300 border-rose-200 bg-white border rounded-2xl hover:bg-rose-200 hover:text-white text-sm px-4 py-2.5 focus:outline-none font-medium w-fit mt-4">
+                Read more
+            </a>
+    </div>
+</div>
+
+<div href="#" class="grid grid-cols-1 md:grid-cols-2 bg-rose-50 p-6 border border-rose-300 rounded-4xl w-fit lg:w-5xl mx-auto my-3">
+    <img class="w-fit h-[17rem]" src="https://wallpapers.com/images/featured/aesthetic-pink-pictures-hp1cau7dhg78eds7.jpg" alt="">
+    <div class="flex flex-col p-6 leading-normal">
+        <h5 class="mb-2 text-2xl text-rose-800 font-bold tracking-tight">Title ipsum lor sit amet.</h5>
+        <p class="italic text-sm text-rose-300 mb-3">Posted on: 12/02/2026</p>
+        <p class="mb-6 text-body">''Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla, veritatis culpa? Voluptatum, quae recusandae. <br>
+            Sit amet consectetur adipisicing elit. Quo nulla eos saepe culpa optio quidem! Voluptatum, sit ipsum. Aperiam...''</p>
+            <a href="#" class="text-rose-300 border-rose-200 bg-white border rounded-2xl hover:bg-rose-200 hover:text-white text-sm px-4 py-2.5 focus:outline-none font-medium w-fit mt-4">
+                Read more
+            </a>
+    </div>
+</div>
+
+<p class="text-rose-800 p-3 text-lg"><u>All entries</u></p>
+
+  </article>
+
+  <aside class="bg-white p-10">
+   
+    <form class="max-w-sm mx-auto bg-rose-200 rounded-2xl px-6 pb-5 text-white"> 
+        <h2 id="contact" class="mb-5 pt-5 text-4xl">Join our family!   </h2>
+    <h3 class="text-2xl mb-2">Subscribe to the Newsletter</h3>
+     <input type="text" id="name" class="bg-rose-50 border border-rose-400 rounded-xl mb-2 text-rose-400 text-sm  focus:ring-brand focus:outline-none block w-full px-3 py-2.5 shadow-xs placeholder:text-body" placeholder="Your name" required />
+      <input type="email" id="email" class="bg-rose-50 border border-rose-400 rounded-xl mb-2 text-rose-400 text-sm  focus:ring-brand focus:outline-none block w-full px-3 py-2.5 shadow-xs placeholder:text-body" placeholder="Your email" required />
+  <button class="btn bg-rose-100 p-4 border-rose-300 border hover:bg-rose-300 rounded-2xl text-rose-400 hover:text-white">Submit</button>
+      
+</form>
+
+    
+  </aside>
+
+  
+
+<footer class="text-rose-900">
+<div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+<p class="text-center"><u>ABOUT</u>&emsp;&emsp;|&emsp;&emsp;<u>CAREERS</u>&emsp;&emsp;|&emsp;&emsp;<u>FAQ</u>  </p>
+  <hr class="my-6 border-default sm:mx-auto lg:my-8" />
+  <div class="sm:flex sm:items-center sm:justify-between">
+      <div class="flex mt-4 sm:justify-center sm:mt-0">
+        <a href="#" class="nci ncn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true" class="nbo">
+              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" fill-rule="evenodd"></path>
+            </svg>
+          </a>
+        <a href="#" class="text-body hover:text-heading ms-5">
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"/></svg>
+        </a>
+        <a href="#" class="ms-5">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="24" height="24" class="nbo">
+              <path d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" fill-rule="evenodd"></path>
+            </svg>
+          </a>
+          <a href="#" class="ms-5">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true" class="nbo">
+              <path d="M19.812 5.418c.861.23 1.538.907 1.768 1.768C21.998 8.746 22 12 22 12s0 3.255-.418 4.814a2.504 2.504 0 0 1-1.768 1.768c-1.56.419-7.814.419-7.814.419s-6.255 0-7.814-.419a2.505 2.505 0 0 1-1.768-1.768C2 15.255 2 12 2 12s0-3.255.417-4.814a2.507 2.507 0 0 1 1.768-1.768C5.744 5 11.998 5 11.998 5s6.255 0 7.814.418ZM15.194 12 10 15V9l5.194 3Z" clip-rule="evenodd" fill-rule="evenodd"></path>
+            </svg>
+          </a>
+      </div>
+       <span class="text-sm text-body sm:text-center">© 2026 BLOQ INC</a>. All Rights Reserved.
+      </span>
+  </div>
+</div>
+</footer>
+
+<button class="mx-auto flex"><a href="/">Go back</a></button>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+
 </body>
 
 </html>
